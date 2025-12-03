@@ -69,7 +69,7 @@ export default function ChatPage() {
       </header>
 
       {/* Chat Area */}
-      <div className="flex-1 flex flex-col max-w-4xl mx-auto w-full">
+      <div className="flex-1 flex flex-col mx-auto w-full">
         {/* Loading State */}
         {isLoading && (
           <div className="flex-1 flex items-center justify-center">
