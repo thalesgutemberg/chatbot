@@ -2,7 +2,7 @@ import { ArrowLeft, Send, User, Bot, AlertCircle, RefreshCw } from 'lucide-react
 import { useRef, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useChat } from '../hooks/useChat';
-import { HealthDot } from '../components/ui/HealthCheckIndicator';
+import { HealthDot, default as HealthCheckIndicator } from '../components/ui/HealthCheckIndicator';
 import MessageContent from '../components/MessageContent';
 
 export default function ChatPage() {
@@ -57,7 +57,7 @@ export default function ChatPage() {
                 <h1 className="font-semibold text-gray-900">Sua IA Comercial</h1>
                 <div className="flex items-center space-x-2">
                   <HealthDot />
-                  <p className="text-sm text-gray-500">Online • Resposta em segundos</p>
+                  <HealthCheckIndicator showText={true} size={14} />
                 </div>
               </div>
             </div>
