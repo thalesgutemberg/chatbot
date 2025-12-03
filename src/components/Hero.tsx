@@ -32,7 +32,7 @@ export default function Hero() {
                 to="/chat"
                 className="bg-blue-600 text-white px-8 py-4 rounded-full hover:bg-blue-700 transition-all font-semibold text-center shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
               >
-                Ver demonstração
+                Ir para o Chat
               </Link>
             </div>
 
