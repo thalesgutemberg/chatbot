@@ -1,4 +1,5 @@
 import { MessageSquare, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export default function Hero() {
   return (
@@ -20,6 +21,13 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
+              <Link
+                to="/chat"
+                className="bg-gray-100 text-gray-700 px-8 py-4 rounded-full hover:bg-gray-200 transition-all font-semibold text-center border-2 border-gray-300 flex items-center justify-center space-x-2"
+              >
+                <MessageSquare size={20} />
+                <span>Experimentar Chat</span>
+              </Link>
               <a
                 href="https://wa.me/5511999999999?text=Quero%20testar%20gr%C3%A1tis"
                 target="_blank"

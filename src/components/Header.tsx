@@ -1,5 +1,6 @@
-import { Menu, X } from 'lucide-react';
+import { Menu, X, MessageSquare } from 'lucide-react';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -32,6 +33,13 @@ export default function Header() {
               {item.label}
             </a>
           ))}
+          <Link
+            to="/chat"
+            className="flex items-center space-x-2 bg-gray-100 text-gray-700 px-4 py-2 rounded-full hover:bg-gray-200 transition-colors font-medium"
+          >
+            <MessageSquare size={16} />
+            <span>Testar Chat</span>
+          </Link>
           <a
             href="https://wa.me/5511999999999"
             target="_blank"
@@ -64,6 +72,14 @@ export default function Header() {
                 {item.label}
               </a>
             ))}
+            <Link
+              to="/chat"
+              className="flex items-center justify-center space-x-2 bg-gray-100 text-gray-700 px-4 py-3 rounded-full hover:bg-gray-200 transition-colors font-medium"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              <MessageSquare size={16} />
+              <span>Testar Chat</span>
+            </Link>
             <a
               href="https://wa.me/5511999999999"
               target="_blank"

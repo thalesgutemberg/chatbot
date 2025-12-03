@@ -1,3 +1,104 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Markdown Styles */
+.prose {
+  color: inherit;
+}
+
+.prose-invert {
+  color: #ffffff;
+}
+
+.prose-invert h1,
+.prose-invert h2,
+.prose-invert h3,
+.prose-invert h4,
+.prose-invert h5,
+.prose-invert h6 {
+  color: #ffffff;
+}
+
+.prose-invert p {
+  color: #ffffff;
+}
+
+.prose-invert strong {
+  color: #ffffff;
+}
+
+.prose-invert a {
+  color: #93c5fd;
+}
+
+.prose-invert a:hover {
+  color: #dbeafe;
+}
+
+.prose-invert blockquote {
+  color: #e5e7eb;
+  border-left-color: #6b7280;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.prose-invert code {
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.prose-invert pre {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.prose-invert table {
+  border-color: #4b5563;
+}
+
+.prose-invert th {
+  background-color: #374151;
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+
+.prose-invert td {
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+
+.prose-invert ul,
+.prose-invert ol {
+  color: #ffffff;
+}
+
+/* Syntax Highlighting */
+.hljs {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.hljs-keyword {
+  color: #c084fc;
+}
+
+.hljs-string {
+  color: #10b981;
+}
+
+.hljs-number {
+  color: #f59e0b;
+}
+
+.hljs-comment {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.hljs-function {
+  color: #3b82f6;
+}
+
+.hljs-variable {
+  color: #ef4444;
+}
