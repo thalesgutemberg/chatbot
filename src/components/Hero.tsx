@@ -28,22 +28,12 @@ export default function Hero() {
                 <MessageSquare size={20} />
                 <span>Experimentar Chat</span>
               </Link>
-              <a
-                href="https://wa.me/5511999999999?text=Quero%20testar%20gr%C3%A1tis"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/chat"
                 className="bg-blue-600 text-white px-8 py-4 rounded-full hover:bg-blue-700 transition-all font-semibold text-center shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
               >
-                Testar grátis
-              </a>
-              <a
-                href="https://wa.me/5511999999999?text=Gostaria%20de%20falar%20com%20um%20especialista"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-white text-blue-600 px-8 py-4 rounded-full hover:bg-gray-50 transition-all font-semibold text-center border-2 border-blue-600"
-              >
-                Falar com especialista
-              </a>
+                Ver demonstração
+              </Link>
             </div>
 
             <div className="flex items-center space-x-8 pt-4 text-sm text-gray-600">
