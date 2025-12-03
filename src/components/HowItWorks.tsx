@@ -1,4 +1,5 @@
 import { Upload, Brain, Link2, MessageCircle } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export default function HowItWorks() {
   const steps = [
@@ -61,14 +62,12 @@ export default function HowItWorks() {
         </div>
 
         <div className="mt-16 text-center">
-          <a
-            href="https://wa.me/5511999999999?text=Quero%20saber%20mais%20sobre%20como%20funciona"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/chat"
             className="inline-block bg-blue-600 text-white px-8 py-4 rounded-full hover:bg-blue-700 transition-all font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
           >
             Ver demonstração
-          </a>
+          </Link>
         </div>
       </div>
     </section>
